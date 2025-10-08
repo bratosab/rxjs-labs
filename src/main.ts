@@ -1,0 +1,1 @@
+import './lab10-subjects'
